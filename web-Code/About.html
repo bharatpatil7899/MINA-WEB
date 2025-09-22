@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="style1.css">
+  
+</head>
+<body>
+
+
+
+  <!-- logos -->
+  
+  <div class="container-fluid py-2 border-bottom">
+  <div class="d-flex justify-content-end align-items-center gap-2" style="height:48px;">
+    <button id="desktopBtn" class="btn btn-light px-3" style="box-shadow:0 0 0 4px #ede5fc;">
+      <i class="fa-solid fa-laptop"></i>
+    </button>
+    <button id="mobileBtn" class="btn btn-light px-3">
+      <i class="fa-solid fa-mobile"></i>
+    </button>
+    <button class="btn btn-primary fw-semibold px-4" style="height:40px;">
+      Start building <i class="bi bi-arrow-right ms-2"></i>
+    </button>
+  </div>
+</div>
+
+  <!--  -->
+
+
+<!-- Navbar (same as Home) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Index.html">MINA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="New-Collection.html">New collection</a></li>
+            <li><a class="dropdown-item" href="All-Collections.html">All products</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="Sustainability.html" class="nav-link">Sustainability</a></li>
+        <li class="nav-item"><a href="About.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="Contact.html" class="nav-link">Contact</a></li>
+          <li><a class="nav-link" data-bs-toggle="offcanvas" href="#cartSidebar" role="button" aria-controls="cartSidebar"><i class="fa-solid fa-bag-shopping"></i></a>
+</li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- offcanvas for cart icon -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartSidebar" aria-labelledby="cartSidebarLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="cartSidebarLabel">Shopping bag</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p class="fs-4 fw-bold">Shopping bag is empty</p>
+  </div>
+</div>
+
+<!--  -->
+
+<div class=head-p ><p>Free shipping on orders over $50 amount</p></div>
+
+<!-- Hero -->
+<section class="text-white text-center d-flex align-items-center" style="background:url('/assets/About Mina.avif') no-repeat center/cover; min-height:300px;">
+  <div class="container py-5">
+    <h1 class="display-4">About Mina</h1>
+  </div>
+</section>
+
+<div class="container py-5">
+  <p class="fs-4 text-center">Mina is a brand born out of love for ceramics, vivid colours and passion for life.</p>
+</div>
+
+<!-- About Info -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-6">
+        <img src="/assets/alex & Laura.avif" class="img-fluid rounded" alt="Alex & Laura" id="same-size-img">
+      </div>
+      <div class="col-md-6">
+        <h2>Alex & Laura</h2>
+        <p>Two creative minds that came together at art school, Alex and Laura founded Mina with a shared passion for design and sustainability. For them, success is more than just about having a bestselling product. Every piece in our store has been created with love by Alex and Laura. They take inspiration from the world around them when it comes to shapes, colors, and the clay that they work with. Join us on our mission to fill every home with beautiful, sustainable décor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 align-items-center flex-md-row-reverse">
+      <div class="col-md-6">
+        <img src="/assets/Sustainability about.avif" class="img-fluid rounded" alt="Sustainability" id="same-size-img">
+      </div>
+      <div class="col-md-6">
+        <h2>Sustainability</h2>
+        <p>
+          Our thoughts about the planet impact everything we do, from the clay we use to the packaging we provide.
+        </p>
+        <a href="#" class="btn btn-dark">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer (same as Home) -->
+<footer class="bg-light py-4 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div>
+      <h2 class="mb-2">MINA</h2>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-dark"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <ul class="nav mt-3 mt-md-0">
+      <li class="nav-item"><a class="nav-link text-dark" href="Contact.html">Contact</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="Return.html">Returns</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="P&D.html">Payments & Delivery</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

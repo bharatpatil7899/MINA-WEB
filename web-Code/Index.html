@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main</title>
+  <!-- Bootstrap & FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="style1.css">
+  
+</head>
+<body>
+
+
+  <!--  logos-->
+  
+  <div class="container-fluid py-2 border-bottom">
+  <div class="d-flex justify-content-end align-items-center gap-2" style="height:48px;">
+
+    <button id="desktopBtn" class="btn btn-light px-3" style="box-shadow:0 0 0 4px #ede5fc;">
+      <i class="fa-solid fa-laptop"></i>
+    </button>
+
+    <button id="mobileBtn" class="btn btn-light px-3">
+      <i class="fa-solid fa-mobile"></i>
+    </button>
+
+    <button class="btn btn-primary fw-semibold px-4" style="height:40px;">
+      Start building <i class="bi bi-arrow-right ms-2"></i>
+    </button>
+    
+  </div>
+</div>
+
+  <!--  -->
+
+
+
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Index.html">MINA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse align-items-center" id="navbarNav" ;>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="New-Collection.html">New collection</a></li>
+            <li><a class="dropdown-item" href="All-Collections.html">All products</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="Sustainability.html" class="nav-link">Sustainability</a></li>
+        <li class="nav-item"><a href="About.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="Contact.html" class="nav-link">Contact</a></li>
+       
+        <li><a class="nav-link" data-bs-toggle="offcanvas" href="#cartSidebar" role="button" aria-controls="cartSidebar"><i class="fa-solid fa-bag-shopping"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- offcanvas for cart icon -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartSidebar" aria-labelledby="cartSidebarLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="cartSidebarLabel">Shopping bag</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p class="fs-4 fw-bold">Shopping bag is empty</p>
+  </div>
+</div>
+
+<!--  -->
+
+
+
+
+<div class=head-p ><p>Free shipping on orders over $50 amount</p></div>
+
+
+
+
+<!-- Hero -->
+<section class="bg-dark text-white text-center d-flex align-items-center" style="background:url('/assets/Handamade Ceramics BG.jpeg') no-repeat center/cover; min-height:70vh;">
+  <div class="container py-5">
+    <h1 class="display-4">Handmade ceramics</h1>
+    <p class="lead">Painted clay ceramics made with love.</p>
+    <a href="#" class="btn btn-light btn-lg mt-3">Shop now</a>
+  </div>
+</section>
+
+
+
+
+
+<!-- Bestsellers -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our bestsellers</h2>
+    <div class="row g-4">
+      
+      <div class="col-12 col-sm-6 col-lg-3">
+        <a href="#" style="text-decoration: none;">
+        <div class="card position-relative h-100">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-2">SALE</span>
+          <img src="/assets/Candy Flowerpot.avif" class="card-img-top" alt="Candy Flowerpot">
+          <div class="card-body text-center text-black ">
+            <h5 class="card-title ">'Candy' Flowerpot</h5>
+            <p class="card-text">$49.00</p>
+          </div>
+          </a>
+        </div>
+      </div>
+
+      
+      <div class="col-12 col-sm-6 col-lg-3">
+        <a href="#">
+        <div class="card position-relative h-100">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-2">SALE</span>
+          <img src="/assets/Drop vase.avif" class="card-img-top" alt="Drop Vase">
+          <div class="card-body text-center text-black">
+            <h5 class="card-title">'Drop' Vase</h5>
+            <p class="card-text">$42.00</p>
+          </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <a href="#">
+        <div class="card h-100">
+          <img src="/assets/Wave vase.avif" class="card-img-top" alt="Wave Vase">
+          <div class="card-body text-center text-black">
+            <h5 class="card-title">'Wave' Vase</h5>
+            <p class="card-text text-danger">SOLD OUT</p>
+          </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <a href="#">
+        <div class="card h-100">
+          <img src="/assets/Sun Vase.avif" class="card-img-top" alt="Sun Vase">
+          <div class="card-body text-center text-black ">
+            <h5 class="card-title">'Sun' Vase</h5>
+            <p class="card-text">$68.00</p>
+          </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Home decor items -->
+<section class="py-5 text-center" style="background:url('/assets/Home Decore Items BG.jpg') no-repeat center/cover;min-height:400px;">
+  <div class="container py-5">
+    <h2>Home decor items</h2>
+    <p>Find your new favorite pieces.</p>
+    <a href="#" class="btn btn-dark btn-lg">Shop now</a>
+  </div>
+</section>
+
+<!-- About + Sustainability Info -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-6">
+        <div class="card h-100 text-center">
+          <img src="/assets/About Mina.avif" class="card-img-top" alt="About Mina">
+          <div class="card-body">
+            <h5 class="card-title">About Mina</h5>
+            <p class="card-text">Mina is a brand born out of a passion for ceramics.</p>
+            <a href="#" class="btn btn-outline-dark">Learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100 text-center">
+          <img src="/assets/Sustainability.avif" class="card-img-top" alt="Sustainability">
+          <div class="card-body">
+            <h5 class="card-title">Sustainability</h5>
+            <p class="card-text">Mina is an eco-friendly brand that cares about sustainability.</p>
+            <a href="#" class="btn btn-outline-dark">Learn more</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Newsletter -->
+<section class="py-5 text-center" style="background:url('/assets/Sign-up for our newsletter BG.png') no-repeat center/cover;min-height:300px;">
+  <div class="container py-5">
+    <h2>Sign-up for our newsletter</h2>
+    <form class="row justify-content-center g-2 mt-3">
+      <div class="col-auto">
+        <input type="email" class="form-control" placeholder="Your email address" required>
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-dark">Submit</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+
+<!-- Instagram -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2>Follow us on Instagram</h2>
+    <div class="row justify-content-center mb-3">
+      <div class="col-4 col-md-2 mb-3"><img src="/assets/Follow us on Instagram 1.avif" class="img-fluid rounded" alt="Follow us on Instagram 1"></div>
+      <div class="col-4 col-md-2 mb-3"><img src="/assets/Follow us on Instagram 2.avif" class="img-fluid rounded" alt="Follow us on Instagram 2"></div>
+      <div class="col-4 col-md-2 mb-3"><img src="/assets/Follow us on Instagram 3.avif" class="img-fluid rounded" alt="Follow us on Instagram 3"></div>
+    </div>
+    <a href="#" class="btn btn-outline-dark">@mina_store</a>
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="bg-light py-4 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div>
+      <h2 class="mb-2">MINA</h2>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-dark"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <ul class="nav mt-3 mt-md-0">
+      <li class="nav-item"><a class="nav-link text-dark" href="Contact.html">Contact</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="Return.html">Returns</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="P&D.html">Payments & Delivery</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script1.js"></script>
+</body>
+</html>
